@@ -4,6 +4,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 각 문서에 원문 출처 링크와 요약을 함께 담습니다.
 ## 에이전트 · 툴링
 
+**[MLX Swift LM](docs/agents/2026-11-29-mlx-swift-lm-foundation-models-bridge.md)** · 2026-11-29
+
+- HuggingFace 모델을 `LanguageModelSession` 에 끼우는 게 "코드 몇 줄"이라고 들었으면 조건이 여기 있음
+- 어댑터는 능력을 추론하지 않음. **`capabilities:` 를 손으로 선언하고 기본값은 `[.guidedGeneration]` 하나**, 초과 요청은 런타임 에러
+- 브리지는 **27.0 SDK** 를 요구하지만 스키마 강제 출력은 **iOS 17** 부터 단독으로 됨
+
 **[Claude for Foundation Models](docs/agents/2026-10-25-claude-for-foundation-models.md)** · 2026-10-25
 
 - 온디바이스 4K 컨텍스트에 막혀서 백엔드 세울 궁리를 하고 있었으면 이 자리임
