@@ -4,6 +4,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 각 문서에 원문 출처 링크와 요약을 함께 담습니다.
 ## 에이전트 · 툴링
 
+**[Skills over MCP](docs/agents/2026-11-20-skills-over-mcp.md)** · 2026-11-30
+
+- 스킬을 `~/.claude/skills/` 에도 `.agents/skills/` 에도 두고 싶지 않았으면 이 자리임
+- 서버가 `skills/list` 로 **URI · SHA-256 · 바이트 크기** 매니페스트를 주고, **파일 하나만 바뀌어도 승인이 취소됨**
+- 대신 **`claude -p`, Agent SDK, GitHub Actions 에서 안 됨.** CI 를 이 위에 세울 수 없음
+
 **[Claude for Foundation Models](docs/agents/2026-10-25-claude-for-foundation-models.md)** · 2026-10-25
 
 - 온디바이스 4K 컨텍스트에 막혀서 백엔드 세울 궁리를 하고 있었으면 이 자리임
