@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[Video 스키마 도메인](docs/practices/2026-11-30-video-schema-domain-siri-ai.md)** · 2026-12-03
+
+- 작품 재생을 `playAudio` 나 `openAsset` 으로 우겨넣고 있었으면 그 우회가 끝난 자리임
+- **primary 도메인 13번째**로 들어옴. 인텐트 4 · 엔티티 8 · 열거형 3, 전부 **27.3 베타**
+- 릴리스 노트는 **macOS** 를 적었는데 심볼 배열에 있는 건 **Mac Catalyst** 고, `.video.movie` 는 엔티티 둘을 **끌고 옴**
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
