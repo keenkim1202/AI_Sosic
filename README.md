@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[Claude Code 의 기본 auto-compact 창이 400K 로 내려감](docs/practices/2026-12-01-claude-code-autocompact-400k.md)** · 2026-12-04
+
+- 설정을 안 건드렸는데 긴 세션이 갑자기 일찍 요약되기 시작했으면 이 자리임
+- 모델별 `auto` 가 **1M 에서 400K** 로, 실제 발동은 **약 367K**. `-p` 와 SDK 실행도 포함
+- 상태줄 `used_percentage` 의 **분모도 같이 바뀌어** 80% 경고가 800K 에서 320K 로 내려왔음
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
