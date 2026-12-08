@@ -4,6 +4,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 각 문서에 원문 출처 링크와 요약을 함께 담습니다.
 ## 에이전트 · 툴링
 
+**[Claude Code 바이너리가 AOT 컴파일로 바뀜](docs/agents/2026-12-07-claude-code-aot-binary-runtime.md)** · 2026-12-08
+
+- 업데이트하고 나서 컨테이너에서 `claude` 가 안 뜨면 볼 자리임
+- Linux·macOS 에서 **스택 한도 540 KB** 가 필요해졌고, Linux 는 **`vm.overcommit_memory=2`·`ulimit -d` 7 GB 미만·Rosetta x64** 에서 못 뜰 수 있음
+- mod 코드에서 **JIT 가 빠졌는데 훅 시간 한도는 그대로**임. 넘긴 훅은 에러가 아니라 건너뛰어짐
+
 **[Claude for Foundation Models](docs/agents/2026-10-25-claude-for-foundation-models.md)** · 2026-10-25
 
 - 온디바이스 4K 컨텍스트에 막혀서 백엔드 세울 궁리를 하고 있었으면 이 자리임
