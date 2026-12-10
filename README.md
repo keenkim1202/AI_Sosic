@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[Messages API 비동기 툴](docs/practices/2026-12-09-async-tools-messages-api.md)** · 2026-12-10
+
+- 느린 툴 하나가 돌기 시작하면 같이 부른 빠른 툴 결과까지 못 받던 그 멈춤
+- `status: "running"` 으로 호출을 열어 두고 결과를 한 번 더 보냄. **stable 인데 on-demand compaction·배치·Tool runner 와는 못 씀**
+- API 는 커넥션도 타임아웃도 안 들고 **뭐가 도는지 알려주지도 않음**. 실행 중 호출 목록은 앱이 영속화할 것
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
