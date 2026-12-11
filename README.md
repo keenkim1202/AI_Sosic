@@ -248,6 +248,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 에이전트 보안
 
+**[샌드박스가 자격증명을 기본으로 가림](docs/security/2026-12-09-sandbox-default-credential-hiding.md)** · 2026-12-11
+
+- 샌드박스 켜 둔 맥에서 `git push` 가 갑자기 `Permission denied (publickey)` 로 떨어졌으면 이 자리임
+- `~/.ssh`·`~/.aws`·`~/.gnupg` 와 **Claude Code 자신의 토큰 파일**까지 가려짐. 기본값이 `"standard"` 로 바뀜
+- 대신 **npm·`gh`·Git over HTTPS 는 일부러 열린 채**임. Linux 에서는 가려진 폴더에 쓴 파일이 **에러 없이 버려짐**
+
 **[작업 디렉터리 밖 쓰기 차단](docs/security/2026-10-30-working-directory-write-block.md)** · 2026-11-01
 
 - `deny` 룰이 계속 뚫리는 걸 보고 경로째로 막는 스위치는 없나 싶었으면 이 자리임
