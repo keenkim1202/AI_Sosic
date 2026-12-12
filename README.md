@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[세이프가드가 모델을 갈아 버릴 때](docs/practices/2026-12-10-safeguard-model-fallback-claude-code.md)** · 2026-12-12
+
+- 세션이 어느 순간부터 멍청해졌다고 느꼈으면, 모델이 바뀐 것일 수 있음
+- 플래그된 요청은 폴백 모델에서 다시 돌고 **세션이 그 모델에 남음.** effort 도 **전환 시점 레벨을 끌고 감**
+- **CLAUDE.md 와 git status 때문에 첫 요청이 플래그될 수 있고**, 서브에이전트는 묻지 않고 실패함
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
