@@ -248,6 +248,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 에이전트 보안
 
+**[샌드박스 안에서 새 git 저장소 만들기](docs/security/2026-12-11-sandbox-new-git-repositories.md)** · 2026-12-14
+
+- 샌드박스를 켰더니 `git clone` 이 `Operation not permitted` 로 죽는 걸 보고 버그인 줄 알았으면 이 자리임
+- v2.1.346 의 `sandbox.allowNewRepositories`. **macOS 만, 안쪽 두 단계까지, 점 경로는 계속 차단**이고 문서가 **"약해진다"**고 직접 적음
+- 막아 둔 쪽의 정체는 새 `HEAD`·`objects`·`refs` **격리**. 심어진 `.git` 이 **다음에 샌드박스 밖에서** 실행되기 때문임
+
 **[작업 디렉터리 밖 쓰기 차단](docs/security/2026-10-30-working-directory-write-block.md)** · 2026-11-01
 
 - `deny` 룰이 계속 뚫리는 걸 보고 경로째로 막는 스위치는 없나 싶었으면 이 자리임
