@@ -248,6 +248,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 에이전트 보안
 
+**[limited 샌드박스에서 Claude API 호출이 거부됨](docs/security/2026-12-15-limited-sandbox-claude-api-calls.md)** · 2026-12-15
+
+- `api.anthropic.com` 을 `allowed_hosts` 에 넣어 뒀는데 403 이 나면 이 자리임. 호스트를 더 열어도 안 풀림
+- 판정 축이 **호출 종류와 키 소유 조직** 둘. 같은 회사의 두 번째 조직도 **다른 조직**이고, 세션 읽기가 그 키에서는 403
+- 메모리 스토어 쓰기와 자격증명 검증은 **이미 실패 중**. 403 이 권하는 `unrestricted` 전환은 문서가 **하지 말라고 막음**
+
 **[작업 디렉터리 밖 쓰기 차단](docs/security/2026-10-30-working-directory-write-block.md)** · 2026-11-01
 
 - `deny` 룰이 계속 뚫리는 걸 보고 경로째로 막는 스위치는 없나 싶었으면 이 자리임
