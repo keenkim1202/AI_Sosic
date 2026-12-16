@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[auto memory 는 지시가 아님](docs/practices/2026-12-15-claude-code-auto-memory-not-instructions.md)** · 2026-12-16
+
+- "기억해 둬" 로 규칙을 걸어 두고 지켜지겠거니 하고 있었으면 이 자리임
+- v2.1.348 에서 `MEMORY.md` 가 **반드시 따라야 할 지시 자리에서 내려왔음.** 강제는 `CLAUDE.md` 와 훅으로
+- 같은 릴리스가 **기억시킨 비밀번호를 지우던 것**을 고침. 평문이고 보존 기간 청소에서도 빠짐
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
