@@ -248,6 +248,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 에이전트 보안
 
+**[Claude Code 2.1.352 의 권한 눈금 둘](docs/security/2026-12-17-mcp-param-rules-and-local-ports.md)** · 2026-12-18
+
+- MCP 툴 하나를 통째로 막을지 통째로 열지밖에 고를 수 없어서 답답했으면 이 자리임
+- 설정 파일에 **`mcp__github__create_pull_request(repo:acme*)`** 가 써지고, 샌드박스는 **localhost 포트를 골라서** 열 수 있게 됨
+- 그런데 **둘 다 2026-12-18 기준 공식 문서에 없음.** 권한 문서는 아직 "설정 파일은 그 룰을 건너뛴다"고 적혀 있음
+
 **[작업 디렉터리 밖 쓰기 차단](docs/security/2026-10-30-working-directory-write-block.md)** · 2026-11-01
 
 - `deny` 룰이 계속 뚫리는 걸 보고 경로째로 막는 스위치는 없나 싶었으면 이 자리임
