@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[Claude API 인증서가 P-384 로 바뀜](docs/practices/2026-12-18-claude-api-tls-p384-and-pinning.md)** · 2026-12-19
+
+- 앱에 인증서 핀을 박아 뒀으면 서버가 키를 바꾸는 날 출시된 빌드가 끊김
+- `api.anthropic.com`·`platform.claude.com`·`claude.ai` 가 **P-384** 로. **TLS 1.2 에 P-384 가 없으면 `wrong curve`**
+- 전환 날짜도 새 SPKI 해시도 공개 안 됨. 그래서 핀은 **갱신이 아니라 제거**밖에 선택지가 없음
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
