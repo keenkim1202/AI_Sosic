@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[Claude API 추적이 정식이 됨](docs/practices/2026-12-16-claude-api-tracing-ga.md)** · 2026-12-20
+
+- 모델도 트래픽도 안 바꿨는데 토큰 그래프가 꺾였으면 먼저 볼 자리임
+- compaction 사용량이 **`anthropic.compaction` 에서 그 아래 `anthropic.model_request` 로** 옮겨갔고, 배치·OpenAI 호환 엔드포인트·advisor 가 새로 덮임
+- 합산 가이드와 스팬 레퍼런스가 **서로 어긋나 있음.** 그리고 Console API 키로 돌던 자격증명 교체 잡은 이제 거절됨
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
