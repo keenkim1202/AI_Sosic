@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[Resumable Messages](docs/practices/2026-12-22-resumable-messages.md)** · 2026-12-23
+
+- 긴 응답이 문장 중간에서 잘려서 "이어서 써줘"를 붙여 본 적 있으면 이 자리임
+- `max_tokens`·60분 타임아웃·`pause_turn` 에서 **24시간짜리 재개 토큰**이 나오고, 턴 하나가 여러 요청에 걸침
+- 그런데 **토큰은 응답 끝에서만 오므로 끊긴 연결은 못 살림.** 구조화 출력 쓰는 화면은 토큰 자체가 안 나옴
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
