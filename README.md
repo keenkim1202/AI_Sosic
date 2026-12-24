@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[thinking titles 베타](docs/practices/2026-12-21-thinking-display-titles.md)** · 2026-12-24
+
+- 스트리밍 화면이 추론 내내 빈 채로 멈춰 있는 걸 스피너 하나로 때우고 있었으면 이 자리임
+- `thinking.display` 의 네 번째 값 `"titles"`. **스트리밍이 아니면 에러 없이 `"omitted"` 로 취급**되고, 제목과 요약은 **같이 못 받음**
+- `signature` 가 안 바뀌어서 **캐시도 바인딩도 안 깨짐.** 대신 **Swift SDK 도 없고 Foundation Models 경로에는 베타 헤더를 보낼 자리도 없음**
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
