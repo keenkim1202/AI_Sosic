@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[schema_enforcement_failed](docs/practices/2026-12-21-schema-enforcement-failed.md)** · 2026-12-26
+
+- structured outputs 를 켜 뒀으니 JSON 은 믿고 파싱해도 된다고 생각하고 있으면 이 자리임
+- Claude 5.5 이후 모델에서 스키마 미준수가 **HTTP 200 + `stop_details: null` + 청구됨**으로 옴. Bedrock 은 400, 배치 결과는 `succeeded`
+- strict tool use 쪽은 더 조용함. **에러 없이 툴 호출이 그냥 몇 개 빠진 채로** 돌아올 수 있음
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
