@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[Entity card snippets](docs/practices/2026-12-30-entity-card-snippets.md)** · 2026-12-30
+
+- 인텐트 결과에 공들여 붙인 스니펫이 Siri AI 대화에서는 안 뜰 수 있음
+- 엔티티에 붙는 카드가 **27.3** 에 생겼고 뷰는 **미리 구운 정적 아카이브**로 저장됨
+- `[.standard]` 만 신고하면 워치 맥락에서 카드가 아니라 `DisplayRepresentation` 으로 떨어짐
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
