@@ -248,6 +248,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 에이전트 보안
 
+**[mcp_tool 훅의 onFailure](docs/security/2026-12-21-mcp-tool-hook-onfailure.md)** · 2026-12-31
+
+- `PreToolUse` 에 스캐너를 붙여 두고 게이트가 서 있다고 믿고 있었으면 이 자리임
+- 문서가 직접 적음. **"A policy hook with a wrong path or a crashing script then lets everything through"**
+- 게다가 기본 동작이 **나흘 사이 두 번 뒤집혔고**, 이제 같은 훅이 **두 번 돌 수 있음**
+
 **[작업 디렉터리 밖 쓰기 차단](docs/security/2026-10-30-working-directory-write-block.md)** · 2026-11-01
 
 - `deny` 룰이 계속 뚫리는 걸 보고 경로째로 막는 스위치는 없나 싶었으면 이 자리임
