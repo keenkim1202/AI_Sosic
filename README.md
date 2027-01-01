@@ -248,6 +248,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 에이전트 보안
 
+**[Bash 허용 규칙이 xargs 를 더 이상 덮지 않음](docs/security/2026-12-14-bash-allow-rule-xargs-narrowing.md)** · 2027-01-01
+
+- `find ... | xargs rm -rf` 단계가 CI 에서 조용히 죽기 시작했으면 원인이 여기 적혀 있음
+- **2.1.347** 브레이킹 체인지 셋이 전부 허용 범위를 좁히는 쪽임. `Bash(rm *)` 가 `xargs rm` 을 덮지 않고, `claude -p` 에서는 프롬프트가 아니라 **거부**로 떨어짐
+- 그런데 이 변경 둘의 1차 서술이 **릴리스 노트에만** 있음. Permissions 문서와 Agent SDK 문서는 예전 서술 그대로
+
 **[작업 디렉터리 밖 쓰기 차단](docs/security/2026-10-30-working-directory-write-block.md)** · 2026-11-01
 
 - `deny` 룰이 계속 뚫리는 걸 보고 경로째로 막는 스위치는 없나 싶었으면 이 자리임
