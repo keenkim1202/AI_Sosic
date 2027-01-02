@@ -84,6 +84,12 @@ AI 관련 아티클과 문서, 릴리스 노트를 수집해 정리해 두는 �
 
 ## 방법론
 
+**[온디바이스 KV 캐시 최적화](docs/practices/2027-01-02-foundation-models-kv-cache-sessions.md)** · 2027-01-02
+
+- 앱을 껐다 켜고 같은 대화를 열면 첫 응답만 유독 느렸으면 그건 버그가 아니라 구조임
+- 토큰 순서가 **instructions → 툴 정의 → 트랜스크립트** 로 고정이고, **프로필 전환은 prefix 전체를 갈아치움**
+- `historyTransform` 을 **stateful 로 쓰면 원본이 그대로여도 매 턴 무효화**됨. 측정은 cached input tokens / total input tokens
+
 **[Usage and Cost Analytics API](docs/practices/2026-10-29-usage-cost-analytics-api.md)** · 2026-10-31
 
 - 분당 폴링으로 지출을 막던 코드를 그대로 옮기면 조용히 늦게 도는 계기판이 됨
